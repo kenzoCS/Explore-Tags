@@ -1,0 +1,33 @@
+body {
+    background-color: grey;
+    color: white;
+}
+
+p {
+    color: brown;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+    font-weight: bolder;
+}
+
+p:hover{
+    color: black                                                                     ;
+}
+
+img {
+    height: 80px;
+    padding: 50px;
+}
+
+.allyne {
+    background-color: wheat;
+    color: snow;
+    padding: 80px;
+    margin: 80px;
+}
+
+.allyne {
+    text-align: left;
+    color: forestgreen;
+}
